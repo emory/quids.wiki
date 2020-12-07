@@ -8,7 +8,7 @@ I am using the term `quids` to refer to our children that have a queer identity,
 
 ## why
 
-I have queer children, and I rely on queer friends and parents with queer children to learn how to be the best parent, ally, and advocate I can be for my children. I collect a lot of things to read, things to watch, and I'm creating an index that might assist other parents or other family members of quids, because they need our love and support. Their lives depend on it, so it's incredibly important to learn as much as you can to ensure these quids have the best support system as we can give them.
+I have non-conforming/queer children, and I am lucky to have queer friends and parents of queer children and they help me to learn how to be the best parent, ally, and advocate I can be for them and my children.
 
 ### who
 

@@ -1,8 +1,6 @@
 # Learn More
 
-There is a lot to learn for a lot of people when it comes to understanding what it is to be non-binary or transgender, and understanding is what you need to be willing to do in order to best love and support the quids in your life. Those of us parents that were born after 1970 have almost certainly had friends, family members and colleagues that come out as non-binary or trans-gender late in life after living 30-40 years as their sex they were assigned at birth. We are indebted to these pioneers. They are probably the bravest people you will ever meet. They’re also the people preparing the world around us to better understand our children. They’ve been fighting to be treated with respect and dignity and you should be joining them as an ally not just because of your quids, but because it’s the moral and ethical thing to do. 
-
-You may have some things you wish you did differently. It’s never too late, and you don’t have to wait. Learn about their lives and what it is like to live in a world that often does not welcome them. Love them, support them, and ask how you can help them, _but it isn’t their job to educate you_, that’s your job.
+There is a lot to learn for a lot of people when it comes to understanding what it is to be non-binary or transgender, and understanding is what you need to be willing to do in order to best love and support the quids in your life.
 
 ## Movies
 

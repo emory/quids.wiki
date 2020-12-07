@@ -8,7 +8,9 @@ I am using the term `quids` to refer to our children that have a queer identity,
 
 ## why
 
-I have non-conforming/queer children, and I am lucky to have queer friends and parents of queer children and they help me to learn how to be the best parent, ally, and advocate I can be for them and my children.
+I have non-conforming/queer children, and I am blessed to have queer friends and parents of queer children and we try to help each other learn how to be best parent, ally, and advocate I can be. For them, as well as my children. I suspect my fellow parents that were born after 1970 have almost certainly had friends, family members and colleagues that come out as non-binary or transgender late in life after living 30-40 years as their sex they were assigned at birth. **We are indebted to these pioneers**. They are probably the bravest people you will ever meet. They’re also the people preparing the world around us to better understand our children. They’ve been fighting to be treated with respect and dignity for years and you should be with them as an ally not just because of your quids, but because it’s the moral and ethical thing to do. 
+
+Look, you may have some things you wish you did differently. I absolutely do. It’s never too late, and you don’t have to wait. Learn about their lives and what it is like to live in a world that often does not welcome them. Love them, support them, and ask how you can help them, but it isn’t their job to educate you, that’s your job.
 
 ### who
 

@@ -8,7 +8,9 @@ _I am not ready to work on this section yet. Suffice to say the science and medi
 
 ## Movies
 
-There are some really terrible movies that have portrayed transgender people in particular as violent predators, and you don’t really need to see them unless you want to be unable to sleep at night. Disclosure in particular is an amazing documentary that is specifically about the way transgender people are portrayed in film and TV, and it’s powerful and extremely moving. 
+There are some really terrible movies that have portrayed transgender people in particular as violent predators, and you don’t really need to see them unless you want to be unable to sleep at night. 
+
+So this list is for uplifting and educational media that will inspire, educate, and motivate! 
 
 ### Documentaries
 
